@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Appointment</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        header{
+            background-color: #0f766e;
+            padding:20px 40px
+        }
+        nav{
+            display:flex;
+            justify-content:space-between;
+            align-items: center;
+            flex-wrap: wrap; 
+        }
+        .logo{
+            color:white;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .menu{
+            display:flex;
+            gap:20px
+        }
+        .menu a{
+            color:white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        .menu a :hover{
+            text-decoration: underline;
+        }
+        .doctor{
+            background-color: white;
+            text-align: center;
+            padding:45px
+        }
+        .card{
+            text-align: center;
+            background-color: aliceblue;
+        }
+        .card h1{
+            margin-bottom: 10px;
+        }
+
+        .card p{
+             color: #475569;
+        }
+        .card{
+        padding: 50px 40px;
+        }
+
+        .card h2{
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .doctor-list{
+            display: flex;                    
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;                   
+        }
+        .doctor-card{
+            background-color: white;
+            width: 260px;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+        }
+
+        .doctor-card h3{
+            margin-bottom: 5px;
+        }
+
+        .doctor-card p{
+            color: #64748b;
+        }
+
+        .doctor-card button{
+            margin-top: 15px;
+            padding: 10px 15px;
+            border: none;
+            background-color: #0f766e;
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        .services{
+            background-color: white;
+            padding: 60px 20px;
+        }
+
+        .services h2{
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .service-list{
+            max-width: 1100px;
+            margin: auto;
+            display: flex;             
+            gap: 30px;
+            justify-content: center;
+            flex-wrap: wrap;           
+        }
+
+        .service-card{
+            background-color: #f8fafc;
+            width: 240px;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+        }
+        @media (max-width: 600px){
+            nav{
+                flex-direction: column;       
+                gap: 20px;
+            }
+
+            .menu{
+                flex-direction: column;      
+                align-items: center;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">CityCare Hospital</div>
+                <div class="menu">
+                    <a href="#">Home</a>
+                    <a href="#">Doctors</a>
+                    <a href="#">Appointments</a>
+                    <a href="#">Contact</a>
+                </div>
+        </nav>
+    </header>
+    <section class="doctor">
+        <h1>Book Doctor Appointments Online</h1>
+        <p>Choose experienced doctors and book instantly</p>
+    </section>
+    <section class="card">
+    <h2>Available Doctors</h2>
+
+    <div class="doctor-list">
+        <div class="doctor-card">
+            <h3>Dr. Ananya</h3>
+            <p>Cardiologist</p>
+            <button>Book Appointment</button>
+        </div>
+
+        <div class="doctor-card">
+            <h3>Dr. Rahul</h3>
+            <p>Dermatologist</p>
+            <button>Book Appointment</button>
+        </div>
+
+        <div class="doctor-card">
+            <h3>Dr. Meera</h3>
+            <p>Pediatrician</p>
+            <button>Book Appointment</button>
+        </div>
+
+        <div class="doctor-card">
+            <h3>Dr. Vikram</h3>
+            <p>Orthopedic</p>
+            <button>Book Appointment</button>
+        </div>
+    </div>
+</section>
+<div class="services">
+    <h2>Our Services</h2>
+    <div class="service-list">
+        <div class="service-card">
+            <h3>Emergency Care</h3>
+            <p>24/7 emergency medical services with rapid response.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Laboratory</h3>
+            <p>Advanced diagnostic labs with accurate reports.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Pharmacy</h3>
+            <p>In-house pharmacy with all essential medicines.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>OPD Services</h3>
+            <p>Daily outpatient consultations with specialists.</p>
+        </div>
+    </div>
+</div>
+</body>
+</html>
